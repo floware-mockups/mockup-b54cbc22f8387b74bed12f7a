@@ -1,0 +1,267 @@
+{
+  "title": "Catalogo dei corsi interni",
+  "description": "Consulta i corsi di formazione, verifica date e posti disponibili e registra nuove proposte.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "corsi-disponibili",
+      "title": "Corsi disponibili",
+      "description": "Catalogo dei corsi interni con docente, calendario e disponibilità.",
+      "metrics": [
+        {
+          "label": "Corsi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "61"
+        },
+        {
+          "label": "Docenti coinvolti",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "8"
+        ],
+        [
+          "Strumenti di pianificazione",
+          "Organizzazione",
+          "Vela Neri",
+          "13/06/2026",
+          "5"
+        ],
+        [
+          "Dati e indicatori",
+          "Competenze digitali",
+          "Nubi Sera",
+          "15/06/2026",
+          "10"
+        ],
+        [
+          "Accoglienza degli utenti",
+          "Servizi",
+          "Mira Soli",
+          "16/06/2026",
+          "6"
+        ],
+        [
+          "Gestione dei progetti",
+          "Organizzazione",
+          "Timo Lari",
+          "18/06/2026",
+          "9"
+        ],
+        [
+          "Accessibilità dei documenti",
+          "Competenze digitali",
+          "Elda Veli",
+          "19/06/2026",
+          "7"
+        ],
+        [
+          "Comunicazione nei gruppi",
+          "Comunicazione",
+          "Lumo Riva",
+          "22/06/2026",
+          "4"
+        ],
+        [
+          "Archiviazione operativa",
+          "Servizi",
+          "Vela Neri",
+          "23/06/2026",
+          "12"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-corsi",
+      "title": "Calendario corsi",
+      "description": "Consulta le prossime sessioni e i posti prenotabili per ciascuna data.",
+      "metrics": [
+        {
+          "label": "Sessioni in calendario",
+          "value": "8"
+        },
+        {
+          "label": "Posti prenotabili",
+          "value": "61"
+        },
+        {
+          "label": "Categorie attive",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "8"
+        ],
+        [
+          "13/06/2026",
+          "Strumenti di pianificazione",
+          "Organizzazione",
+          "Vela Neri",
+          "5"
+        ],
+        [
+          "15/06/2026",
+          "Dati e indicatori",
+          "Competenze digitali",
+          "Nubi Sera",
+          "10"
+        ],
+        [
+          "16/06/2026",
+          "Accoglienza degli utenti",
+          "Servizi",
+          "Mira Soli",
+          "6"
+        ],
+        [
+          "18/06/2026",
+          "Gestione dei progetti",
+          "Organizzazione",
+          "Timo Lari",
+          "9"
+        ],
+        [
+          "19/06/2026",
+          "Accessibilità dei documenti",
+          "Competenze digitali",
+          "Elda Veli",
+          "7"
+        ],
+        [
+          "22/06/2026",
+          "Comunicazione nei gruppi",
+          "Comunicazione",
+          "Lumo Riva",
+          "4"
+        ],
+        [
+          "23/06/2026",
+          "Archiviazione operativa",
+          "Servizi",
+          "Vela Neri",
+          "12"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "docenti",
+      "title": "Docenti",
+      "description": "Elenco dei docenti interni e dei corsi che tengono nel calendario corrente.",
+      "metrics": [
+        {
+          "label": "Docenti attivi",
+          "value": "6"
+        },
+        {
+          "label": "Corsi assegnati",
+          "value": "8"
+        },
+        {
+          "label": "Categorie coperte",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Docente",
+        "Area",
+        "Corsi assegnati",
+        "Prossima data",
+        "Corsi tenuti"
+      ],
+      "rows": [
+        [
+          "Lumo Riva",
+          "Comunicazione",
+          "Scrittura chiara; Comunicazione nei gruppi",
+          "12/06/2026",
+          "5"
+        ],
+        [
+          "Vela Neri",
+          "Organizzazione e servizi",
+          "Strumenti di pianificazione; Archiviazione operativa",
+          "13/06/2026",
+          "7"
+        ],
+        [
+          "Nubi Sera",
+          "Competenze digitali",
+          "Dati e indicatori",
+          "15/06/2026",
+          "4"
+        ],
+        [
+          "Mira Soli",
+          "Servizi",
+          "Accoglienza degli utenti",
+          "16/06/2026",
+          "6"
+        ],
+        [
+          "Timo Lari",
+          "Organizzazione",
+          "Gestione dei progetti",
+          "18/06/2026",
+          "3"
+        ],
+        [
+          "Elda Veli",
+          "Competenze digitali",
+          "Accessibilità dei documenti",
+          "19/06/2026",
+          "4"
+        ]
+      ],
+      "form": [
+        "Docente",
+        "Area",
+        "Corsi assegnati",
+        "Prossima data",
+        "Corsi tenuti"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
